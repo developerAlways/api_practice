@@ -21,6 +21,4 @@ blogs = {
 def welcome_message():
   return({"message":"Welcome to my blog API"})
 
-@app.get("/all_blogs")
-def welcome_message():
-  return({"message":"Welcome to my blog API"})
+
